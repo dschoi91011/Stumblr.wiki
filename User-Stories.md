@@ -71,3 +71,29 @@
 * As a logged-in user, be able to delete current user's posts.
   * Route: `/:post_id`
     * Delete a post created by current user. Upon deletion, redirect to page listing of all posts made by current user at <route>.
+
+## Comments
+
+### View comments
+
+* As a logged-in user, be able to see all comments on a post.
+  * Route: `/:post_id/comments`
+    * Show all comments of a post.
+
+### Create comment
+
+* As a logged-in user, be able to create/submit a comment on a post.
+  * Route: `/:post_id/comments`
+    * Create and leave a comment on a post not made by current user.
+
+### Update comment
+
+* As a logged-in user, be able to edit/update comments.
+  * Route: `/:post_id/comments`
+    * Update a comment posted by current user.
+
+### Delete comment
+
+* As a logged-in user, be able to delete comment.
+  * Route: `/:post_id/comments`
+    * Delete a comment made by current user.
