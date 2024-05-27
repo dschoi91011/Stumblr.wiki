@@ -37,3 +37,37 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
+
+## Posts
+
+### View posts
+
+* As a logged-in user, be able to see all posts.
+  * Route: `/`
+    * Show all posts.
+
+* As a logged-in user, be able to see the details of a posts.
+  * Route: `/:post_id`
+    * Show a post, including details and comments.
+
+* As a logged-in user, be able to see all posts created by current user.
+  * Route: `/current`
+    * Show all posts made by current user.
+
+### Create post
+
+* As a logged-in user, be able to create my own post.
+  * Route: `/`
+    * Create/submit new post. Upon submission, redirect to newly created post details page at <route>.
+
+### Update post
+
+* As a logged-in user, be able to edit/update current user's posts.
+  * Route: `/:post_id`
+    * Update details of a post created by current user. Upon submission, redirect to updated post's details page at <route>.
+
+### Delete post
+
+* As a logged-in user, be able to delete current user's posts.
+  * Route: `/:post_id`
+    * Delete a post created by current user. Upon deletion, redirect to page listing of all posts made by current user at <route>.
