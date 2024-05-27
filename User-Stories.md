@@ -100,4 +100,16 @@
 
 ## Likes
 
-### 
+### View likes
+
+* As a logged-in user, be able to see who liked a post.
+  * Route: `/:post_id/likes`
+    * Show all users who liked a post.
+
+* As a logged-in user, be able to like a post.
+  * Route: `/:post_id/likes`
+    * Add a like to a post.
+
+* As a logged-in user, be able to remove own like from a post.
+  * Route: `/:post_id/likes`
+    * Delete a like from a post.
