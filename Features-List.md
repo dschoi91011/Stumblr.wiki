@@ -1,7 +1,7 @@
 ## Users/User Authentication
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like creating a business and leaving reviews).
+* Users can't use certain features without logging in (like creating a post or adding comments).
 * Logged in users are directed to the home page or users page.
 * Logged out users are directed to the homepage.
 
