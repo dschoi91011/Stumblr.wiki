@@ -97,3 +97,7 @@
 * As a logged-in user, be able to delete comment.
   * Route: `/:post_id/comments`
     * Delete a comment made by current user.
+
+## Likes
+
+### 
