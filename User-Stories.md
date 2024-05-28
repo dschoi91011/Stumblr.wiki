@@ -113,3 +113,21 @@
 * As a logged-in user, be able to remove own like from a post.
   * Route: `/:post_id/likes`
     * Delete a like from a post.
+
+## Follows
+
+### View follows
+
+* As a logged-in user, be able to see who I'm following.
+  * Route: `/following`
+    * Show all users I'm following.
+
+### Add follow
+
+* As a logged-in user, be able to follow another user.
+  * Route: `/:user_id`
+    * Follow another user.
+
+* As a logged-in user, be able to unfollow another user that I am currently following.
+  * Route: `/:user_id`
+    * Unfollow another user.
