@@ -2,4 +2,4 @@
 
 This is a clone of Tumblr, with a few modifications.
 
-## [Feature List] (https://github.com/dschoi91011/Stumblr/wiki/Features-List)
+## [Features List](https://github.com/dschoi91011/Stumblr/wiki/Features-List)
