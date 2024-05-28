@@ -10,3 +10,6 @@ A summary list of all features and functionalities.
 
 ## [User Stories](https://github.com/dschoi91011/Stumblr/wiki/User-Stories)
 A summary of the user experience on Stumblr.
+
+## [Wireframes](https://github.com/dschoi91011/Stumblr/wiki/Wireframes)
+A general layout for Stumblr's look and feel.
