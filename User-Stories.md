@@ -98,6 +98,23 @@
   * Route: `/:post_id/comments`
     * Delete a comment made by current user.
 
+## Images
+
+### View images
+* A logged-in user can view images of any post, if there is an image.
+  * Route: `/:post_id`
+    * View image as user.
+
+### Create images 
+* Logged-in users can create images for their posts.
+  * Route: `/:post_id`
+    * Add image to current user's post.
+
+### Delete images
+* Logged-in users can delete images from their own posts.
+  * Route: `/:post_id/:image_id`
+    Remove image from current user's post.
+
 ## Likes
 
 ### View likes
