@@ -17,6 +17,11 @@
 * Users should be able to update their comment on a post.
 * Users should be able to delete their comment from a post.
 
+## Images
+* Users should be able to view posted images.
+* Users should be able to add images to their own posts.
+* Users should be able to delete images from their own posts.
+
 ## Likes
 * Users should be able to view the likes on a post.
 * Users should be able to like a post.
