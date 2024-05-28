@@ -106,9 +106,13 @@
   * Route: `/:post_id/likes`
     * Show all users who liked a post.
 
+### Create like
+
 * As a logged-in user, be able to like a post.
   * Route: `/:post_id/likes`
     * Add a like to a post.
+
+### Delete like
 
 * As a logged-in user, be able to remove own like from a post.
   * Route: `/:post_id/likes`
@@ -122,11 +126,13 @@
   * Route: `/following`
     * Show all users I'm following.
 
-### Add follow
+### Create follow
 
 * As a logged-in user, be able to follow another user.
   * Route: `/:user_id`
     * Follow another user.
+
+### Delete follow
 
 * As a logged-in user, be able to unfollow another user that I am currently following.
   * Route: `/:user_id`
